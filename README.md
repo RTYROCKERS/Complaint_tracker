@@ -6,6 +6,11 @@
 
 ## 🌐 Live Website  
 **👉 [https://complaint-tracker-two.vercel.app/](https://complaint-tracker-two.vercel.app/)**  
+This project is deployed on free-tier cloud infrastructure, which may spin down inactive services after periods of inactivity.
+
+As a result, the application may take a few seconds to respond on the first request or may require a refresh if the server is waking up.
+
+For consistent performance, running the project locally or on dedicated infrastructure is recommended.
 
 Explore the live deployed version of **Circus of Wonders** and experience how technology and AI can make civic management smarter.
 
